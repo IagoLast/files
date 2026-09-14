@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clean TypeScript"
+  short_description: "Normas TypeScript y JavaScript del repositorio"
+  default_prompt: "Use $clean-typescript to apply the TypeScript and JavaScript naming, function, service, and type conventions to this change."

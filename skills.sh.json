@@ -3,6 +3,11 @@
   "notGrouped": "bottom",
   "groupings": [
     {
+      "title": "Language",
+      "description": "Skills for TypeScript and JavaScript conventions.",
+      "skills": ["clean-typescript"]
+    },
+    {
       "title": "Frontend",
       "description": "Skills for frontend architecture and browser testing.",
       "skills": [
