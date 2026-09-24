@@ -8,6 +8,11 @@
       "skills": ["clean-typescript"]
     },
     {
+      "title": "Testing",
+      "description": "Skills for behavior-focused testing across the stack.",
+      "skills": ["testing"]
+    },
+    {
       "title": "Frontend",
       "description": "Skills for frontend architecture and browser testing.",
       "skills": [

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Testing"
+  short_description: "Tests de comportamiento real, e2e y con pocos mocks"
+  default_prompt: "Use $testing to write or review tests that verify real behavior end to end instead of implementation details and mocks."
