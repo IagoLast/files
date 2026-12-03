@@ -13,6 +13,11 @@
       "skills": ["testing"]
     },
     {
+      "title": "Backend",
+      "description": "Skills for backend architecture and API design.",
+      "skills": ["backend-architecture"]
+    },
+    {
       "title": "Frontend",
       "description": "Skills for frontend architecture and browser testing.",
       "skills": [

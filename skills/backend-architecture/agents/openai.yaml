@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backend Architecture"
+  short_description: "Recommended clean modular architecture for NestJS & TypeScript backends"
+  default_prompt: "Use $backend-architecture as a practical architecture guide to design, implement, or review a modular NestJS + TypeScript backend feature with commands/queries, in-use-case authorization, and Result error handling."
